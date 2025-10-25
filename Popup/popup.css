@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(219, 209, 209);
+    display: grid;
+    height: 100vh;
+    place-content: center;
+}
+.open-btn{
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+   text-decoration: none;
+}
+.open {
+    display: none;
+    background-color: white;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top:40%;
+    left: 40%;
+    border: 2px white;
+    border-radius: 10px;
+}
+.open:target {
+      display: block;      
+}
+.close-link{
+    display: flex;
+    justify-content: center;
+   background-color: blue;
+    color: white;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 10px;
+   text-decoration: none;
+}
+.Greetings{
+    display: flex;
+    justify-content: center;
+}
